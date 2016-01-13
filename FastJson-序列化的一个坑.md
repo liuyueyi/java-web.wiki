@@ -8,15 +8,15 @@
 
 **而我们希望的是: `{"name":"测试","isUser":true}`**
 
-![](https://github.com/liuyueyi/java-web/blob/dev/doc/img/fastjson_1.jpg)
+![](https://github.com/liuyueyi/java-web/blob/dev/doc/img/fastjson_1.png)
 
 ### 2. 产生原因：
 单步进入FastJson，发现序列化对象的成员前面的key是根据Getter方法来生成的
-![](https://github.com/liuyueyi/java-web/blob/dev/doc/img/fastjson_2.jpg)
+![](https://github.com/liuyueyi/java-web/blob/dev/doc/img/fastjson_2.png)
 
 ### 3. 对比GSON
 同样上面的代码，换成Gson进行序列化，结果如下：
-![](https://github.com/liuyueyi/java-web/blob/dev/doc/img/fastjson_3.jpg)
+![](https://github.com/liuyueyi/java-web/blob/dev/doc/img/fastjson_3.png)
 
 ### 3. tip
 在使用fastJson序列化的时候，需要注意getter方法，特别是成员名为isXXX时，自动生成的get方法是 `isXXX()` ，可能是不满足业务需求的
